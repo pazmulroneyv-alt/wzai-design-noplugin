@@ -5,11 +5,7 @@
 - 安装包：见 [Releases](https://github.com/pazmulroneyv-alt/wzai-design-noplugin/releases)
 - 设置页内置升级入口：独立检测本仓库 Release、下载、SHA-256 校验并拉起安装（与内置渠道版仓库完全隔离）
 - 校验值：每个安装包附 `.sha256` 文件
-- 局域网历史副本：
-  - v1.0.3 目录：`\\192.168.88.8\wz\无限画布二开\wzai-design-v1.0.3-noplugin\`
-  - v1.0.2 目录：`\\192.168.88.8\wz\无限画布二开\wzai-design-v1.0.2-noplugin\`
-  - v1.0.1 目录：`\\192.168.88.8\wz\无限画布二开\wzai-design-v1.0.1-noplugin\`
-  - v1.0.0 目录：`\\192.168.88.8\wz\无限画布二开\wzai-design-v1.0-noplugin\`
+
 
 ## 支持的安装包 (v1.0.6)
 
